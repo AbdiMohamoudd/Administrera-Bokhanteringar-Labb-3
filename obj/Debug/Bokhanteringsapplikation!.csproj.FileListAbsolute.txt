@@ -1,0 +1,14 @@
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\bin\Debug\Bokhanteringsapplikation!.exe.config
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\bin\Debug\Bokhanteringsapplikation!.exe
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\bin\Debug\Bokhanteringsapplikation!.pdb
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!.csproj.AssemblyReference.cache
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\MainWindow.baml
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\MainWindow.g.cs
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\App.g.cs
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!_MarkupCompile.cache
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!.g.resources
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation_.Properties.Resources.resources
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!.csproj.GenerateResource.cache
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!.csproj.CoreCompileInputs.cache
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!.exe
+C:\Users\AbdifatahMohamoud-CD\OneDrive - IT-Högskolan Sverige AB\AbdiMohamoudd\Bokhanteringsapplikation-\Bokhanteringsapplikation!\obj\Debug\Bokhanteringsapplikation!.pdb
